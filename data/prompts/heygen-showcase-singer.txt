@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a young woman singing into a vintage microphone.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: she sings with her eyes closed, swaying.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Bold duotone art direction: exactly two inks, deep ultramarine blue and hot coral pink, high contrast like a screen print or risograph, flat seamless backdrop, crisp graphic shadows, nothing else in frame. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: she sings with her eyes closed, swaying.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

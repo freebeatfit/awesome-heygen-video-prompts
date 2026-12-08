@@ -1,0 +1,14 @@
+subject_definitions:
+<Subject 1> is a stylised 3D woman wrapped in a huge swirling silk scarf in the desert.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: the scarf billows and unwraps in the wind as she turns to the camera.
+
+detailed_description:
+Stylised 3D character art, a high-end fashion render: a doll-like character with large expressive eyes, glossy sculpted hair, smooth flawless skin and retro-futurist fashion with swirling marbled patterns. Hyper-saturated palette of tangerine orange, cobalt blue, violet-magenta and turquoise sky. Surreal desert dunes, sculptural clouds and stylised cacti. Polished, crisp and editorial. The character is fully clothed. Orange flowing into violet-magenta: a giant silk scarf in orange, cobalt and magenta swirls. Horizontal 16:9 frame. The character is dead centre, framed from the chest up, with the surreal landscape around her. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: the scarf billows and unwraps in the wind as she turns to the camera.
+
+overall_soundscape:
+Soft wind.
+
+non_diegetic_music:
+None.

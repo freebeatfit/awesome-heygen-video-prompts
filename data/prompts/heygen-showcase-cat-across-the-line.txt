@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a sleek cat.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: it leaps across the dividing line, turning from dark to light mid-air.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Minimal monotone art direction: the whole frame uses one hue in two tones. A hard straight vertical line splits the frame exactly in half and the tones swap on either side of it, light on dark and dark on light, so the subject is cut into a positive half and a negative half. Flat seamless backdrop, graphic and poster-like, like a Saul Bass or Bauhaus poster. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: it leaps across the dividing line, turning from dark to light mid-air.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

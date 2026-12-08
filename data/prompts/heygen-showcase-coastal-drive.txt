@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a vintage camper van on a coastal road.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: it drives slowly toward the lens along the cliffs.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Vintage 16mm film art direction: warm faded 1970s colour, heavy film grain, soft halation around highlights, gentle gate weave, natural sunlight. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is an original fictional person, fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: it drives slowly toward the lens along the cliffs.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

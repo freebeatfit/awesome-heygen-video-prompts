@@ -1,0 +1,44 @@
+name: Add a HeyGen Video prompt
+description: Share a full HeyGen Video prompt along with its creator credit and original source link.
+title: 'Add prompt: '
+body:
+  - type: input
+    id: source-url
+    attributes:
+      label: Original source URL
+      description: Link to the creator's post, showcase entry, or model gallery page.
+      placeholder: https://www.heygen.com/ai-video-prompts#example
+    validations:
+      required: true
+  - type: input
+    id: creator
+    attributes:
+      label: Creator or publisher
+      description: Name or handle to credit on the gallery entry.
+      placeholder: HeyGen Official
+    validations:
+      required: true
+  - type: textarea
+    id: prompt
+    attributes:
+      label: Full prompt
+      description: Paste the exact prompt text (no promotional URLs or external ads).
+    validations:
+      required: true
+  - type: input
+    id: clip-title
+    attributes:
+      label: Short English title
+      description: Concise title describing what happens in the clip.
+    validations:
+      required: true
+  - type: dropdown
+    id: mode
+    attributes:
+      label: Generation mode
+      options:
+        - Text-to-Video (t2v)
+        - Image-to-Video (i2v)
+        - Reference-to-Video (reference)
+    validations:
+      required: true

@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a little chef in a tall white hat.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: he flips a pancake high into the air and it lands flat on his face.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Claymation stop-motion art direction: handmade plasticine characters on a tiny handcrafted set, animated on twos, visible thumbprints in the clay, soft warm studio light, pastel seamless backdrop. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is an original fictional person, fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: he flips a pancake high into the air and it lands flat on his face.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is an original fictional samurai, clearly not any real person, with a red sash.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: he draws his sword, the blade catching the hard light.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Chiaroscuro monochrome art direction: pure black background, one hard light from the side, everything black and white except a single vivid red accent, deep velvety shadows, like an Irving Penn portrait or a Caravaggio painting. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: he draws his sword, the blade catching the hard light.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

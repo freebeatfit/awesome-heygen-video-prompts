@@ -1,0 +1,14 @@
+subject_definitions:
+<Subject 1> is a young woman with a dark curly bob in a white hoodie at a pale grey concrete skatepark on an overcast day.
+
+summary:
+A 5-second fisheye selfie of <Subject 1>, dead centre in frame: she holds the phone at arm's length and sings along to a song right into the lens, playful and confident.
+
+detailed_description:
+Fisheye phone-camera selfie video, extreme wide-angle lens with a round dark vignette at the edges, direct on-camera flash, authentic social video, crisp 2K detail. Everyone is an original fictional person, fully clothed. No readable signs, words, letters, logos or captions anywhere. Horizontal 16:9 frame. One continuous shot, no cuts. <Subject 1>: she holds the phone at arm's length and sings along to a song right into the lens, playful and confident.
+
+overall_soundscape:
+Natural sound of the place, nothing else.
+
+non_diegetic_music:
+None.

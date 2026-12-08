@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a white running shoe on a mint backdrop.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: it separates into floating layered parts in an exploded view, then snaps back together.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+High-end product commercial art direction: macro lens, studio strobes, glossy reflections, slow motion, a single bold seamless colour backdrop. The product is completely plain, with no label, printing or lettering. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is an original fictional person, fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: it separates into floating layered parts in an exploded view, then snaps back together.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

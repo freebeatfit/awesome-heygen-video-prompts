@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a street dancer in a hooded jacket.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: he pops and locks to a beat, splashing through a puddle.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Neon noir art direction: night, wet reflective ground, magenta and electric cyan neon light, deep black shadows, light haze, raindrops catching the light. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is an original fictional person, fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: he pops and locks to a beat, splashing through a puddle.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

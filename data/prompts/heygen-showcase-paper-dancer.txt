@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a dancer in a flowing dress.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: she spins, the paper dress unfolding in a wide circle.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Layered paper cut-out art direction: hand-cut coloured paper layers with soft shadows between them, stop-motion animation, visible paper texture, warm craft lighting. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is an original fictional person, fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: she spins, the paper dress unfolding in a wide circle.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

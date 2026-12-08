@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a young woman creator holding a tall iced drink up to the lens.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: she sips it and her eyes go wide with delight.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Surreal pop art direction like a Midjourney dreamscape: glossy, saturated orange, magenta and cyan, soft candy-coloured dunes and a giant glowing sun, dreamlike and polished, fashion editorial styling. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: she sips it and her eyes go wide with delight.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

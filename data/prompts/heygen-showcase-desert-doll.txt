@@ -1,0 +1,14 @@
+subject_definitions:
+<Subject 1> is a stylised 3D girl with a sharp black bob and round orange-tinted sunglasses.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: she slowly lowers her sunglasses and looks into the lens as the wind lifts her hair.
+
+detailed_description:
+Stylised 3D character art, a high-end fashion render: a doll-like character with large expressive eyes, glossy sculpted hair, smooth flawless skin and retro-futurist fashion with swirling marbled patterns. Hyper-saturated palette of tangerine orange, cobalt blue, violet-magenta and turquoise sky. Surreal desert dunes, sculptural clouds and stylised cacti. Polished, crisp and editorial. The character is fully clothed. The frame is dominated by warm tangerine orange: orange desert, orange sculptural clouds, an orange ribbed jacket. Horizontal 16:9 frame. The character is dead centre, framed from the chest up, with the surreal landscape around her. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: she slowly lowers her sunglasses and looks into the lens as the wind lifts her hair.
+
+overall_soundscape:
+Soft wind.
+
+non_diegetic_music:
+None.

@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a running sneaker floating in the air.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: it turns slowly, light gliding across the porcelain.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+One-material sculpture art direction: everything in frame, the subject, the props and the floor, is sculpted from a single material, matte white porcelain,, on a seamless backdrop of exactly the same material and colour, soft studio light, like a museum sculpture coming alive. Figures are sculpted fully clothed. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: it turns slowly, light gliding across the porcelain.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

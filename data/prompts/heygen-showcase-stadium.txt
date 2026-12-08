@@ -1,0 +1,17 @@
+subject_definitions:
+<Subject 1> is a football stadium.
+
+summary:
+A 5-second shot of <Subject 1>, dead centre in frame: the players sprint and the crowd jumps to its feet.
+
+retention_analysis:
+The first frame is already striking; the motion is clear from the first second.
+
+detailed_description:
+Tilt-shift miniature art direction: the whole scene looks like a tiny handmade scale model, extreme shallow depth of field blurring the top and bottom of the frame, bright toy-like colours, high overhead angle. Horizontal 16:9 frame. The subject is dead centre with calm negative space around it. Minimal, artistic and premium, crisp 2K detail. Everyone is an original fictional person, fully clothed. No words, letters, numbers, logos or captions anywhere. One continuous shot, no cuts. <Subject 1>: the players sprint and the crowd jumps to its feet.
+
+overall_soundscape:
+Quiet natural sound of exactly this action.
+
+non_diegetic_music:
+None.

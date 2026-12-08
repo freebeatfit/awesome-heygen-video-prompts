@@ -1,0 +1,14 @@
+subject_definitions:
+<Subject 1> is a young man with short bleached hair in a plain white t-shirt on a bright white rooftop under a clear blue sky.
+
+summary:
+A 5-second fisheye selfie of <Subject 1>, dead centre in frame: he leans in close to the lens and sings the last line, then breaks into a big grin.
+
+detailed_description:
+Fisheye phone-camera selfie video, extreme wide-angle lens with a round dark vignette at the edges, direct on-camera flash, authentic social video, crisp 2K detail. Everyone is an original fictional person, fully clothed. No readable signs, words, letters, logos or captions anywhere. Horizontal 16:9 frame. One continuous shot, no cuts. <Subject 1>: he leans in close to the lens and sings the last line, then breaks into a big grin.
+
+overall_soundscape:
+Natural sound of the place, nothing else.
+
+non_diegetic_music:
+None.
